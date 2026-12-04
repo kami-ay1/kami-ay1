@@ -58,7 +58,7 @@
 <h3 align="center">✨ 更多项目</h3>
 
 <p align="center">
-  <a href="https://github.com/kami-ay1/Travel-diary-uni-app-project">Travel-diary-uni-app-project</a> · uni-app 旅游笔记小程序
+  <a href="https://github.com/kami-ay1/Travel-diary-uni-app-project">Travel-diary-uni-app-project · uni-app 旅游笔记小程序</a>
   <br>
   <a href="https://github.com/kami-ay1/kami-Portfolio">kami-Portfolio</a> ·
   <a href="https://github.com/kami-ay1/todo-api">todo-api</a> ·
