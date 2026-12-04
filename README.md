@@ -7,6 +7,8 @@
 - 语言统计 / 连续提交卡片：由在线服务实时生成，改地址里的参数即可换样式
 - 贪吃蛇 / 3D 贡献图：由 .github/workflows 里的两个任务每天自动生成，
   也可以在仓库的 Actions 页面点 Run workflow 手动更新
+- 技术栈图标：仓库自带的 assets/tech-stack-light.svg 和 tech-stack-dark.svg，
+  由 scripts/build-tech-stack.py 生成；要增删图标，改脚本里的 ICONS 列表再运行它
 -->
 
 ![](assets/wave-top.svg)
@@ -70,26 +72,12 @@
 
 <h3 align="center">✨ 技术栈</h3>
 
+<!-- 图标图是仓库里自带的文件，由 scripts/build-tech-stack.py 生成；要增删图标，改那个脚本里的 ICONS 列表后重新运行 -->
 <p align="center">
   <picture>
-    <!-- 图标列表里的逗号必须写成 %2C：srcset 以逗号分隔候选地址，直接写逗号会被截断成只剩第一个图标。
-         perline 是每行最多几个图标；要增删技术，改 i= 后面的列表即可，可用图标见 https://skillicons.dev -->
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Cnodejs%2Cvue%2Cnuxtjs%2Cnestjs%2Cnextjs%2Cexpress%2Cprisma%2Cdocker%2Ckubernetes%2Chtml%2Ccss%2Cgit&perline=8&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Cnodejs%2Cvue%2Cnuxtjs%2Cnestjs%2Cnextjs%2Cexpress%2Cprisma%2Cdocker%2Ckubernetes%2Chtml%2Ccss%2Cgit&perline=8&theme=light" alt="Python、TypeScript、JavaScript、Node.js、Vue、Nuxt.js、NestJS、Next.js、Express、Prisma、Docker、Kubernetes、HTML、CSS、Git" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-dark.svg" />
+    <img src="assets/tech-stack-light.svg" alt="Java、Spring Boot、Spring Cloud、Spring Security、MySQL、Redis、Maven、Python、TypeScript、JavaScript、Node.js、Vue、Nuxt.js、NestJS、Next.js、Express、Prisma、Docker、Kubernetes、HTML、CSS、Git" />
   </picture>
-</p>
-
-<!-- Java 后端这一组用带名字的徽章，因为图标服务里没有 Spring Boot / Spring Cloud / MyBatis 的图标。
-     logo= 后面写的是徽章服务 shields.io 的图标名，和上面 skillicons 的名字不完全一样 -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Spring%20Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Cloud" />
-  <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
-  <img src="https://img.shields.io/badge/MyBatis-4c8dae?style=flat-square&logoColor=white" alt="MyBatis" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven" />
 </p>
 
 <br>
