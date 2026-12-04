@@ -16,7 +16,7 @@
 <h1 align="center">Hi, I'm kami</h1>
 
 <p align="center">
-  work with me to build better world
+  attention is all u need
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@
 
 <br>
 
-你好，我是 kami，坐标杭州。平时主要用 Vue 和 TypeScript 写前端，偶尔用 Python 做点工具和小实验。
+我是全栈 coder，在写代码，做开源。
 
 <h3 align="center">✨ 代表作</h3>
 
@@ -72,9 +72,10 @@
 
 <p align="center">
   <picture>
-    <!-- 图标列表里的逗号必须写成 %2C：srcset 以逗号分隔候选地址，直接写逗号会被截断成只剩第一个图标 -->
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue%2Cts%2Cjs%2Cpython%2Chtml%2Ccss%2Cgit&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=vue%2Cts%2Cjs%2Cpython%2Chtml%2Ccss%2Cgit&theme=light" alt="Vue、TypeScript、JavaScript、Python、HTML、CSS、Git" />
+    <!-- 图标列表里的逗号必须写成 %2C：srcset 以逗号分隔候选地址，直接写逗号会被截断成只剩第一个图标。
+         perline 是每行最多几个图标；要增删技术，改 i= 后面的列表即可，可用图标见 https://skillicons.dev -->
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cpython%2Cts%2Cjs%2Cnodejs%2Cvue%2Cnuxtjs%2Cnestjs%2Cnextjs%2Cexpress%2Cprisma%2Cdocker%2Ckubernetes%2Chtml%2Ccss%2Cgit&perline=8&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=java%2Cpython%2Cts%2Cjs%2Cnodejs%2Cvue%2Cnuxtjs%2Cnestjs%2Cnextjs%2Cexpress%2Cprisma%2Cdocker%2Ckubernetes%2Chtml%2Ccss%2Cgit&perline=8&theme=light" alt="Java、Python、TypeScript、JavaScript、Node.js、Vue、Nuxt.js、NestJS、Next.js、Express、Prisma、Docker、Kubernetes、HTML、CSS、Git" />
   </picture>
 </p>
 
