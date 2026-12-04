@@ -22,28 +22,37 @@ import urllib.request
 SKILL_ICONS_RAW = 'https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/{}.svg'
 SIMPLE_ICONS_JSDELIVR = 'https://cdn.jsdelivr.net/npm/simple-icons@13/icons/{}.svg'
 
-PER_LINE = 8
+PER_LINE = 10
 TILE, PITCH = 256, 300  # skillicons：256 的方块，方块之间留 44
 SCALE = 48.0 / TILE     # skillicons 的输出缩放：每个方块显示为 48 像素
 
 # (图标名, 名称[, 颜色])。图标名是 skillicons 仓库 icons/ 目录里的文件名（不带 .svg）；
 # 以 simple-icons: 开头的从 simple-icons 取，颜色写该品牌色的十六进制（不带 #）。
 ICONS = [
+    # 语言与 Java 后端
     ('Java', 'Java'),
     ('simple-icons:springboot', 'Spring Boot', '6DB33F'),
     ('Spring', 'Spring Cloud'),
     ('simple-icons:springsecurity', 'Spring Security', '6DB33F'),
     ('MySQL', 'MySQL'),
+    ('PostgreSQL', 'PostgreSQL'),
     ('Redis', 'Redis'),
     ('Maven', 'Maven'),
+    ('NodeJS', 'Node.js'),
     ('Python', 'Python'),
+    # 前端
     ('TypeScript', 'TypeScript'),
     ('JavaScript', 'JavaScript'),
-    ('NodeJS', 'Node.js'),
     ('VueJS', 'Vue'),
     ('NuxtJS', 'Nuxt.js'),
-    ('NestJS', 'NestJS'),
+    ('React', 'React'),
     ('NextJS', 'Next.js'),
+    ('Pinia', 'Pinia'),
+    ('Vite', 'Vite'),
+    ('TailwindCSS', 'Tailwind CSS'),
+    ('Sass', 'Sass'),
+    # Node 后端与工具
+    ('NestJS', 'NestJS'),
     ('ExpressJS', 'Express'),
     ('Prisma', 'Prisma'),
     ('Docker', 'Docker'),

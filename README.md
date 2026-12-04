@@ -76,7 +76,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-dark.svg" />
-    <img src="assets/tech-stack-light.svg" alt="Java、Spring Boot、Spring Cloud、Spring Security、MySQL、Redis、Maven、Python、TypeScript、JavaScript、Node.js、Vue、Nuxt.js、NestJS、Next.js、Express、Prisma、Docker、Kubernetes、HTML、CSS、Git" />
+    <img src="assets/tech-stack-light.svg" alt="Java、Spring Boot、Spring Cloud、Spring Security、MySQL、PostgreSQL、Redis、Maven、Node.js、Python、TypeScript、JavaScript、Vue、Nuxt.js、React、Next.js、Pinia、Vite、Tailwind CSS、Sass、NestJS、Express、Prisma、Docker、Kubernetes、HTML、CSS、Git" />
   </picture>
 </p>
 
