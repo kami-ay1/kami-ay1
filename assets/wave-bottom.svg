@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="90" viewBox="0 0 854 90" role="img" aria-label="">
+  <!-- The wave repeats every 213.5 units; translating the group by one period loops seamlessly. -->
+  <defs>
+    <linearGradient id="bottom-wave-gradient" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="213.5" y2="0" spreadMethod="repeat">
+      <stop offset="0" stop-color="#8ec5fc"/>
+      <stop offset="0.5" stop-color="#e0c3fc"/>
+      <stop offset="1" stop-color="#8ec5fc"/>
+    </linearGradient>
+    <path id="bottom-wave-shape" d="M0 34 Q53.375 4 106.75 34 T213.5 34 T320.25 34 T427 34 T533.75 34 T640.5 34 T747.25 34 T854 34 V90 H0 Z"/>
+  </defs>
+  <g fill="url(#bottom-wave-gradient)">
+    <g>
+      <use href="#bottom-wave-shape" opacity="0.3"/>
+      <use href="#bottom-wave-shape" x="854" opacity="0.3"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-213.5 0" dur="9s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <use href="#bottom-wave-shape" opacity="0.5"/>
+      <use href="#bottom-wave-shape" x="854" opacity="0.5"/>
+      <animateTransform attributeName="transform" type="translate" from="-106.75 22" to="-320.25 22" dur="6s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>
