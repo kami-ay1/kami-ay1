@@ -72,8 +72,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue,ts,js,python,html,css,git&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=vue,ts,js,python,html,css,git&theme=light" alt="Vue、TypeScript、JavaScript、Python、HTML、CSS、Git" />
+    <!-- 图标列表里的逗号必须写成 %2C：srcset 以逗号分隔候选地址，直接写逗号会被截断成只剩第一个图标 -->
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue%2Cts%2Cjs%2Cpython%2Chtml%2Ccss%2Cgit&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=vue%2Cts%2Cjs%2Cpython%2Chtml%2Ccss%2Cgit&theme=light" alt="Vue、TypeScript、JavaScript、Python、HTML、CSS、Git" />
   </picture>
 </p>
 
