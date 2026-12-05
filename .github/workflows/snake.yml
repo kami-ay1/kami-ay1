@@ -4,7 +4,7 @@ name: Generate contribution snake
 
 on:
   schedule:
-    - cron: "0 0 * * *" # 每天 UTC 00:00（北京时间 08:00）
+    - cron: "37 0 * * *" # 每天 UTC 00:37（北京时间 08:37）。避开整点：GitHub 文档说整点是高峰，容易延迟
   workflow_dispatch: # 可在 Actions 页面手动运行
 
 permissions:

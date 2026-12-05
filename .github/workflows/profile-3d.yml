@@ -3,7 +3,7 @@ name: Generate 3D contribution calendar
 
 on:
   schedule:
-    - cron: "0 18 * * *" # 每天 UTC 18:00（北京时间次日 02:00）
+    - cron: "23 18 * * *" # 每天 UTC 18:23（北京时间次日 02:23）。避开整点，原因见 snake.yml
   workflow_dispatch: # 可在 Actions 页面手动运行
 
 permissions:
